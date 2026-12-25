@@ -1,7 +1,11 @@
 # RWorkspace Releases
 
-Official APK distribution and update channel for RWorkspace.
+Official distribution channel for RWorkspace by Royan Royani.
 
-**Status: pre-release. No APK is currently published.**
+Status: preparing the new generation. No new-generation APK has been approved for public release yet.
 
-Approved releases will be available through GitHub Releases with version information, changelog and SHA-256 checksums. Install only official signed APKs. This repository is for distribution, not source code or customer data.
+Development and APK builds take place outside GitHub. Approved signed APKs, release notes and SHA-256 checksums will be published here. The update manifest will be added only after its schema and signing compatibility are verified.
+
+Do not install legacy testing APKs as updates to the new generation. Package identity alone does not guarantee signing compatibility.
+
+Source code, customer data, credentials and private signing keys must not be published here.
