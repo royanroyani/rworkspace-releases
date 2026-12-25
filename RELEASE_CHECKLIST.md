@@ -1,0 +1,3 @@
+# Release checklist
+
+No release is approved yet. Before publishing: obtain owner approval; verify APK package com.royanroyani.rworkspace, monotonically increasing versionCode, versionName, SHA-256, byte size, zipalign and apksigner certificate fingerprint against the new-generation installed APK; test in-place upgrade, database migration, backup/restore and startup on device. Audit privacy, permissions, dependencies and third-party asset rights. Publish release notes and checksum alongside the signed APK. Never publish keys, credentials, customer data or private source. Upload the manifest last, after downloading and verifying the published APK. Keep previous release available for recovery; never downgrade over existing data.
