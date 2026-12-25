@@ -1,0 +1,3 @@
+# Source handoff at release
+
+The private repository royanroyani/rworkspace is the intended source archive. It currently contains legacy code; do not mix it with the new generation or overwrite history without an explicit migration plan. At release obtain a complete source archive, build scripts, dependency versions, asset provenance, migration tests, documentation and checksums from Muse. Inspect for credentials, signing keys and customer data before import. Keep signing key backup encrypted outside GitHub. Preserve legacy source separately and import the new generation only after owner approval. No routine CI builds.
